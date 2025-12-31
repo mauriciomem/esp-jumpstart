@@ -1,0 +1,6 @@
+# ESP-Jumpstart Documentation Dependencies
+# Using esp-docs framework for modern Espressif documentation
+esp-docs==1.8.0
+
+# Additional dependencies for enhanced documentation features
+sphinx-copybutton
